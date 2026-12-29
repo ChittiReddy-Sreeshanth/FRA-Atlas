@@ -605,17 +605,7 @@ Available: http://atlas.smartforests.net/en/logbooks/forest-rights-act/
 - IoT-based environmental monitoring
 - Automated policy analytics
 
-----
 
-## 👥 Team
-
-| Member | Responsibility |
-|--------|---------------|
-| D. Sanjana | Authentication System, OCR & NER Integration, Blockchain Integrity Layer, WebGIS Development |
-| B. Shiva Sai | AI-Based Asset Identification, CNN Model Training, Satellite Classification Pipeline, DSS Engine Development |
-| P. Kowshika | Research, Testing, Documentation & System Validation |
-
----
 <div align="center">
 
 *Empowering forest communities through AI-powered spatial intelligence and transparent governance.*
