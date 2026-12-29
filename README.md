@@ -53,7 +53,7 @@ FRA Atlas is an AI-powered WebGIS platform designed for integrated monitoring of
 - [Role-Based Access Control](#-role-based-access-control)
 - [Project Status](#-project-status)
 - [Research Papers & References](#-research-papers--references)
-- [Team](#-team)
+
 
 ---
 
